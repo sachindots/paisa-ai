@@ -15,7 +15,12 @@ An AI money co-pilot built in public, sprint by sprint, for the **Zero to FDE** 
 One sprint per week on the [Paisa AI · Sprints](#) board: planning → a branch per ticket → pull request with review → tests in CI → deploy → review and retro.
 
 ## Status
-Sprint 0: setting up. Nothing to run yet.
+Sprint 0: setting up.
+
+```bash
+uv sync
+uv run pytest
+```
 
 ## License
 MIT
